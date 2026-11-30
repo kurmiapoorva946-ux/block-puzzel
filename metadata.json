@@ -1,0 +1,6 @@
+{
+  "name": "PrismBlock",
+  "description": "A modern, colorful 8x8 block puzzle game with smooth drag-and-drop, line-clear combos, sound effects, and local high-score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
